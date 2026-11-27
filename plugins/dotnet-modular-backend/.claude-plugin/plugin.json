@@ -1,0 +1,6 @@
+{
+  "name": "dotnet-modular-backend",
+  "description": "Arquitectura de backend .NET modular: mediador propio sin MediatR, pipeline de behaviors, Result→ProblemDetails, Unit of Work, orchestrators, outbox, idempotencia y tests de arquitectura.",
+  "version": "1.0.0",
+  "author": { "name": "JamirGDC" }
+}

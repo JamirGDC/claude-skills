@@ -1,0 +1,13 @@
+{
+  "name": "jamirdc-skills",
+  "owner": { "name": "JamirGDC" },
+  "metadata": { "description": "Skills personales para Claude Code" },
+  "plugins": [
+    {
+      "name": "dotnet-modular-backend",
+      "source": "./plugins/dotnet-modular-backend",
+      "description": "Arquitectura de backend .NET modular: mediador propio sin MediatR, pipeline de behaviors, Result→ProblemDetails, Unit of Work, orchestrators, outbox, idempotencia y tests de arquitectura.",
+      "version": "1.0.0"
+    }
+  ]
+}
